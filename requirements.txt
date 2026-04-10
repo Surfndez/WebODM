@@ -4,7 +4,7 @@ APScheduler==3.2.0
 billiard==3.6.3.0
 https://github.com/OpenDroneMap/WebODM/releases/download/v3.1.1/celery-4.4.0-pytz.zip
 coreapi>=2.3.3
-Django==2.2.27
+Django==4.2.30
 django-appconf==1.0.2
 django-codemirror2==0.2
 django-colorfield==0.1.15
